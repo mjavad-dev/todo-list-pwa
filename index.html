@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="دفتر کارهای روزانه با قابلیت نصب و استفاده آفلاین">
+    <meta name="theme-color" content="#1d4d4f">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <meta name="apple-mobile-web-app-title" content="دفتر کارها">
+    <title>دفتر کارهای روزانه</title>
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="icons/icon-192.png" sizes="192x192" type="image/png">
+    <link rel="apple-touch-icon" href="icons/icon-192.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="page-shell">
+        <section class="hero">
+            <div class="hero-copy">
+                <p class="eyebrow">برنامه ریزی شخصی</p>
+                <h1>دفتر کارهای روزانه</h1>
+                <p class="lead">کارهایت را ثبت کن، وضعیتشان را مدیریت کن و حتی بدون اینترنت هم ادامه بده.</p>
+            </div>
+
+            <div class="hero-actions">
+                <button class="install-btn" id="installBtn" type="button" hidden>نصب اپ</button>
+                <div class="status-chip" id="connectionStatus">آنلاین</div>
+            </div>
+        </section>
+
+        <section class="container" aria-label="مدیریت کارها">
+            <div class="input-group">
+                <input type="text" id="todoInput" placeholder="کار جدید را وارد کنید..." autocomplete="off" inputmode="text">
+                <button class="add-btn" type="button" onclick="addTodo()">افزودن</button>
+            </div>
+
+            <div class="filters" aria-label="فیلتر کارها">
+                <button class="filter-btn active" type="button" onclick="setFilter('all', this)">همه</button>
+                <button class="filter-btn" type="button" onclick="setFilter('active', this)">باقیمانده</button>
+                <button class="filter-btn" type="button" onclick="setFilter('completed', this)">انجام شده</button>
+            </div>
+
+            <ul class="todo-list" id="todoList"></ul>
+
+            <div class="stats" id="stats"></div>
+        </section>
+    </main>
+
+    <div class="toast-region" id="toastRegion" aria-live="polite" aria-atomic="true"></div>
+
+    <script src="todo.js"></script>
+</body>
+</html>

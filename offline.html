@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#1d4d4f">
+    <title>آفلاین | دفتر کارهای روزانه</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --bg: #f4efe6;
+            --accent: #1d4d4f;
+            --ink: #183133;
+            --muted: #627172;
+            --surface: rgba(255, 252, 245, 0.88);
+            --shadow: 0 28px 80px rgba(24, 49, 51, 0.14);
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: "Vazirmatn", "Segoe UI", Tahoma, sans-serif;
+            background:
+                radial-gradient(circle at top right, rgba(255, 214, 153, 0.6), transparent 28%),
+                linear-gradient(160deg, var(--bg) 0%, #f7f3ec 42%, #dcebe5 100%);
+            color: var(--ink);
+            display: grid;
+            place-items: center;
+            padding: 24px;
+        }
+
+        .offline-card {
+            width: min(100%, 520px);
+            background: var(--surface);
+            border-radius: 28px;
+            padding: 32px 28px;
+            box-shadow: var(--shadow);
+            text-align: center;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 72px;
+            height: 72px;
+            margin-bottom: 18px;
+            border-radius: 24px;
+            background: rgba(29, 77, 79, 0.12);
+            color: var(--accent);
+            font-size: 2rem;
+        }
+
+        h1 {
+            font-size: clamp(1.8rem, 5vw, 2.4rem);
+            margin-bottom: 14px;
+        }
+
+        p {
+            line-height: 1.9;
+            color: var(--muted);
+            margin-bottom: 22px;
+        }
+
+        a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 50px;
+            padding: 0 22px;
+            border-radius: 999px;
+            background: var(--accent);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <main class="offline-card">
+        <div class="badge">📡</div>
+        <h1>اتصال اینترنت در دسترس نیست</h1>
+        <p>
+            اگر قبلا اپلیکیشن را باز کرده باشی، نسخه اصلی از کش بارگذاری می شود.
+            این صفحه فقط به عنوان fallback نمایش داده شده است تا بتوانی بعد از اتصال دوباره به برنامه برگردی.
+        </p>
+        <a href="./index.html">بازگشت به دفتر کارها</a>
+    </main>
+</body>
+</html>

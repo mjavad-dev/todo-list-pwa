@@ -1,0 +1,28 @@
+{
+    "name": "دفتر کارهای روزانه",
+    "short_name": "کارها",
+    "description": "اپلیکیشن مدیریت کارهای روزانه با پشتیبانی نصب و استفاده آفلاین",
+    "lang": "fa",
+    "dir": "rtl",
+    "id": "./",
+    "start_url": "./index.html",
+    "scope": "./",
+    "display": "standalone",
+    "orientation": "portrait",
+    "background_color": "#f4efe6",
+    "theme_color": "#1d4d4f",
+    "icons": [
+        {
+            "src": "icons/icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "icons/icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "any maskable"
+        }
+    ]
+}
